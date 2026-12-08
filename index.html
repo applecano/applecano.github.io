@@ -1,75 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WikiMom</title>
-    <link rel="icon" href="assets/images/favicon.png" type="image/png">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intersun Co., Ltd.</title>
+  <meta name="description" content="Intersun Co., Ltd. — for the better day.">
+  <meta name="theme-color" content="#14130F">
+  <link rel="canonical" href="https://www.intersun.vn/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Intersun">
+  <meta property="og:description" content="For the better day.">
+  <meta property="og:url" content="https://www.intersun.vn/">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body style="display: flex; flex-direction: column; min-height: 100vh;">
-    <header class="bg-white text-dark text-center p-3 border-bottom">
-        <div class="container d-flex justify-content-between align-items-center">
-            <div class="d-flex align-items-center">
-                <a href="index.html"><img src="assets/images/Banner-Trans.png" alt="WikiMom Logo" class="me-3" style="height: 40px;"></a>
-            </div>
-            <a href="#" id="download-button" class="download-button">Download</a>
+<body>
+
+  <header class="nav" id="top">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand" aria-label="Intersun home">
+        <svg class="brand-mark" viewBox="0 0 40 24" aria-hidden="true"><path d="M6 18a14 14 0 0 1 28 0z"/><rect x="2" y="20" width="36" height="2" rx="1"/></svg>
+        <span>Intersun</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#principles">Principles</a>
+        <a href="#perspective">Perspective</a>
+        <a href="#company">Company</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-sky" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="horizon"></div>
+      </div>
+      <div class="wrap hero-copy">
+        <h1>For the <em>better</em> day.</h1>
+        <p class="lede">Intersun is built on patience, precision and a long view of the world. We take on what matters, and we see it through.</p>
+      </div>
+    </section>
+
+    <section class="statement wrap reveal">
+      <p>We work quietly, across disciplines and borders, on things meant to outlast the moment that made them.</p>
+    </section>
+
+    <section class="principles wrap" id="principles">
+      <h2 class="section-title reveal">Principles</h2>
+      <ol class="principle-list">
+        <li class="reveal">
+          <span class="num">01</span>
+          <h3>A long horizon</h3>
+          <p>We measure our work in decades, not quarters. What we build today should still hold its value tomorrow.</p>
+        </li>
+        <li class="reveal">
+          <span class="num">02</span>
+          <h3>Quiet precision</h3>
+          <p>We prefer results to announcements. Care in the details is how trust is earned and kept.</p>
+        </li>
+        <li class="reveal">
+          <span class="num">03</span>
+          <h3>Shared light</h3>
+          <p>Progress is only worth making if it reaches people. We work with partners who believe the same.</p>
+        </li>
+        <li class="reveal">
+          <span class="num">04</span>
+          <h3>Stewardship</h3>
+          <p>We hold what we are given — capital, time and confidence — with responsibility toward those who come next.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="perspective" id="perspective">
+      <div class="wrap perspective-inner">
+        <h2 class="section-title reveal">Perspective</h2>
+        <div class="essay">
+          <blockquote class="reveal">“No man steps in the same river twice.”<cite>Heraclitus</cite></blockquote>
+          <div class="essay-body reveal">
+            <p>Time gives everyone the same twenty-four hours. The difference between an ordinary result and a lasting one lies in how those hours are used.</p>
+            <p>Time is also an honest test. What is superficial is forgotten; only what is deep and true survives it. That is the standard we hold ourselves to.</p>
+            <p>And each new day is an opening — to correct, to create and to contribute. We intend to use every one of them well.</p>
+            <figure class="signature">
+              <img src="assets/signature.png" alt="Founder’s signature" width="900" height="360" loading="lazy">
+              <figcaption>Founder, Intersun</figcaption>
+            </figure>
+          </div>
         </div>
-    </header>
-    <main style="flex: 1 0 auto;">
-        <div id="home-content">
-            <div id="myCarousel" class="carousel slide mb-6" data-bs-ride="carousel">
-                <div class="carousel-indicators">
-                    <!-- Indicators will be dynamically generated -->
-                </div>
-                <div class="carousel-inner">
-                    <!-- Slides will be dynamically generated -->
-                </div>
-                <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
-                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Previous</span>
-                </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
-                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Next</span>
-                </button>
-            </div>
-        </div>
-    </main>
-    <footer class="bg-light text-dark text-center p-3 border-top">
-        <div class="container d-flex justify-content-between align-items-center">
-            <div class="d-flex align-items-center">
-                &copy; 2025 Intersun Co., Ltd
-                <div style="padding-left: 16px;"></div>
-                <a href="https://facebook.com" target="_blank" class="text-dark me-2"><i class="bi bi-facebook"></i></a>
-                <a href="https://instagram.com" target="_blank" class="text-dark me-2"><i class="bi bi-instagram"></i></a>
-                <a href="https://tiktok.com" target="_blank" class="text-dark me-2"><i class="bi bi-tiktok"></i></a>
-                <a href="https://x.com" target="_blank" class="text-dark me-2"><i class="bi bi-twitter-x"></i></a>
-            </div>
-            <div class="d-flex align-items-center">
-                <select id="language-select" class="form-select w-auto me-2">
-                    <option value="en"><i class="bi bi-translate"></i> English</option>
-                    <option value="vi"><i class="bi bi-translate"></i> Tiếng Việt</option>
-                </select>
-                <a href="pri.html" id="footer-button" class="btn btn-link">Privacy</a>
-            </div>
-        </div>
-    </footer>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/showdown/dist/showdown.min.js"></script>
-    <script src="scripts.js"></script>
-    <script>
-        // Set the language select dropdown to the stored language
-        const storedLanguage = localStorage.getItem('selectedLanguage');
-        if (storedLanguage) {
-            document.getElementById('language-select').value = storedLanguage;
-        }
-        // Update the download link based on the device
-        updateDownloadLink();
-    </script>
+      </div>
+    </section>
+
+    <section class="company wrap" id="company">
+      <h2 class="section-title reveal">Company</h2>
+      <div class="company-grid reveal">
+        <dl>
+          <div><dt>Name</dt><dd>Intersun Co., Ltd.</dd></div>
+          <div><dt>Headquarters</dt><dd>Hanoi, Vietnam</dd></div>
+          <div><dt>Reach</dt><dd>Partners and people across the world</dd></div>
+        </dl>
+        <p class="company-note">We rarely speak about our work in public. If there is a reason for us to talk, we would be glad to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner reveal">
+        <h2>Let’s talk about<br>what comes next.</h2>
+        <p>Intersun Co., Ltd. · Hanoi, Vietnam</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Intersun Co., Ltd. All rights reserved.</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
 </body>
 </html>
